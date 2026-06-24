@@ -1,3 +1,4 @@
+<img width="1543" height="758" alt="Screenshot 2026-06-24 101607" src="https://github.com/user-attachments/assets/72d20501-c7b5-460b-aec8-d3a9dc0ca314" />
 # 🦁⚽📖 Premier League Wiki App
 
 Welcome to the **Premier League Wiki App**! An interactive, modern, and dynamic web application designed for fans of English football. This project was developed with the goal of providing a detailed information hub on Premier League clubs, using real-time data and offering a smooth and visually appealing user experience (UX).
