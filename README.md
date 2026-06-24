@@ -7,6 +7,17 @@ This app serves as an excellent technical showcase, demonstrating good practices
 ---
 
 # 📸 Visual Demo
+<img width="1483" height="704" alt="Screenshot 2026-06-24 100419" src="https://github.com/user-attachments/assets/b5219179-ae22-4727-adff-92c034111b55" />
+<img width="1198" height="712" alt="Screenshot 2026-06-24 100945" src="https://github.com/user-attachments/assets/e0a0989e-edbd-4b3e-8a2c-250b22ebdc3e" />
+<img width="1198" height="709" alt="Screenshot 2026-06-24 100926" src="https://github.com/user-attachments/assets/dca97565-5c69-4ce1-a10f-e9259205bf4e" />
+<img width="1189" height="723" alt="Screenshot 2026-06-24 100850" src="https://github.com/user-attachments/assets/0a6c249a-6c73-449a-9c11-b02e8c3df487" />
+<img width="1194" height="722" alt="Screenshot 2026-06-24 100823" src="https://github.com/user-attachments/assets/8e4891a2-3b4f-4e89-ad8f-c0429d219b97" />
+<img width="1384" height="765" alt="Screenshot 2026-06-24 100756" src="https://github.com/user-attachments/assets/5ca73c8f-7cdf-483b-b9d2-8178197b4aff" />
+<img width="1397" height="765" alt="Screenshot 2026-06-24 100712" src="https://github.com/user-attachments/assets/11ebc76d-dfb8-4ca9-9623-6e69886cf242" />
+<img width="1404" height="766" alt="Screenshot 2026-06-24 100622" src="https://github.com/user-attachments/assets/a0f2540e-144f-43c1-bb7b-9ff80433b0de" />
+<img width="1382" height="725" alt="Screenshot 2026-06-24 100543" src="https://github.com/user-attachments/assets/e77fead9-6076-4578-a268-39367d283035" />
+<img width="1385" height="741" alt="Screenshot 2026-06-24 100516" src="https://github.com/user-attachments/assets/21587c62-84bb-4e0b-83b2-812b1e3c355f" />
+
 
 # 🚀 Live Deployment
 
