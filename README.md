@@ -1,73 +1,72 @@
-# React + TypeScript + Vite
+# 🦁⚽📖 Premier League Wiki App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Welcome to the **Premier League Wiki App**! An interactive, modern, and dynamic web application designed for fans of English football. This project was developed with the goal of providing a detailed information hub on Premier League clubs, using real-time data and offering a smooth and visually appealing user experience (UX).
 
-Currently, two official plugins are available:
+This app serves as an excellent technical showcase, demonstrating good practices in modern frontend development, clean architecture, static typing, and performance optimization.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+# 📸 Visual Demo
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# 🚀 Live Deployment
 
-## Expanding the ESLint configuration
+[wiki-premier-league.vercel.app](https://wiki-premier-league.vercel.app/)
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## 🚀 Main Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- **🎨Dynamic Visual Identity:** The user interface automatically adapts its color palette, backgrounds, and visual accents based on the club you're checking out, immersing the user in their favorite team's ecosystem.
+- **🔀Dynamic Routing:** Smooth navigation between the homepage, detailed team profiles, stadiums, standings tables, and history.
+- **🛡️Skeleton Loaders:** Implementation of asynchronous _skeleton_ loading screens to improve perceived speed and provide a clean visual transition while data is being fetched.
+- **📊Real-Time API Consumption:** Full integration with [TheSportsDB API](https://www.thesportsdb.com/) to get accurate data about clubs, badges, stadiums, social media, and historical information.
+- **📱Fully Responsive Design:** An optimized experience for both mobile devices and desktop screens, paying attention to every detail of accessibility and modern design.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## 🛠️ Tech Stack
+
+The project is built using the most in-demand and efficient tools of the current frontend ecosystem:
+
+- **React.js & Next.js / Vite:** _(Choose your framework)_ Architecture based on reactive and efficient components.
+- **TypeScript:** Strict static typing to ensure scalability, code readability, and prevent runtime errors.
+- **CSS Modules:** Modular and encapsulated styles that prevent collisions and allow clean maintenance.
+- **Advanced Hooks:** Optimal use of `useEffect`, `useCallback`, `useMemo`, and custom states for efficient lifecycle and component rendering management.
+- **Fetch API / Axios:** Optimized management of asynchronous HTTP requests with loading and error state control.
+
+---
+
+## 📂 Project Architecture
+
+The code is organized under a modular and clean structure that facilitates the separation of responsibilities:
+
+```text
+src/
+├── components/        # Reusable components (Navbar, Footer, TeamCard, etc.)
+│   └── ui/            # Base UI elements (Skeleton, Buttons, Loaders)
+├── hooks/             # Custom hooks for shared logic and API requests
+├── pages/ or app/     # Main views and dynamic routing
+├── services/          # API client configurations and data fetching functions
+├── styles/            # Global and component-specific CSS modules
+├── types/             # Interface and TypeScript type definitions
+└── utils/             # Utility functions and formatting helpers
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## 🚀 Local installaion and Setup
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+If you want to clone the project and run it locally, follow these steps:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/ramseszvdev/wiki-premier-league.git
+   ```
+2. Navigate to the project directory:
+   ```bash
+   cd wiki-premier-league
+   ```
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+4. Start the development server:
+   ```bash
+   npm run dev
+   ```
