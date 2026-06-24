@@ -1,4 +1,3 @@
-<img width="1543" height="758" alt="Screenshot 2026-06-24 101607" src="https://github.com/user-attachments/assets/72d20501-c7b5-460b-aec8-d3a9dc0ca314" />
 # 🦁⚽📖 Premier League Wiki App
 
 Welcome to the **Premier League Wiki App**! An interactive, modern, and dynamic web application designed for fans of English football. This project was developed with the goal of providing a detailed information hub on Premier League clubs, using real-time data and offering a smooth and visually appealing user experience (UX).
@@ -11,6 +10,7 @@ This app serves as an excellent technical showcase, demonstrating good practices
 <img width="1483" height="704" alt="Screenshot 2026-06-24 100419" src="https://github.com/user-attachments/assets/b5219179-ae22-4727-adff-92c034111b55" />
 <img width="1382" height="725" alt="Screenshot 2026-06-24 100543" src="https://github.com/user-attachments/assets/e77fead9-6076-4578-a268-39367d283035" />
 <img width="1198" height="709" alt="Screenshot 2026-06-24 100926" src="https://github.com/user-attachments/assets/dca97565-5c69-4ce1-a10f-e9259205bf4e" />
+<img width="1543" height="758" alt="Screenshot 2026-06-24 101607" src="https://github.com/user-attachments/assets/72d20501-c7b5-460b-aec8-d3a9dc0ca314" />
 <img width="1385" height="741" alt="Screenshot 2026-06-24 100516" src="https://github.com/user-attachments/assets/21587c62-84bb-4e0b-83b2-812b1e3c355f" />
 <img width="1189" height="723" alt="Screenshot 2026-06-24 100850" src="https://github.com/user-attachments/assets/0a6c249a-6c73-449a-9c11-b02e8c3df487" />
 <img width="1194" height="722" alt="Screenshot 2026-06-24 100823" src="https://github.com/user-attachments/assets/8e4891a2-3b4f-4e89-ad8f-c0429d219b97" />
