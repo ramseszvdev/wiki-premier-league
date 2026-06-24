@@ -7,6 +7,7 @@ This app serves as an excellent technical showcase, demonstrating good practices
 ---
 
 # 📸 Visual Demo
+<img width="677" height="643" alt="Screenshot 2026-06-24 115736" src="https://github.com/user-attachments/assets/b853069e-fb21-4f9c-8cad-96470ed23bbb" />
 <img width="1483" height="704" alt="Screenshot 2026-06-24 100419" src="https://github.com/user-attachments/assets/b5219179-ae22-4727-adff-92c034111b55" />
 <img width="1382" height="725" alt="Screenshot 2026-06-24 100543" src="https://github.com/user-attachments/assets/e77fead9-6076-4578-a268-39367d283035" />
 <img width="1198" height="709" alt="Screenshot 2026-06-24 100926" src="https://github.com/user-attachments/assets/dca97565-5c69-4ce1-a10f-e9259205bf4e" />
